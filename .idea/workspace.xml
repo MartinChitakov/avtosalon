@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a6edc1b2-7771-4149-a5fb-1da3773f38a0" name="Changes" comment="avtosalon" />
+    <list default="true" id="a6edc1b2-7771-4149-a5fb-1da3773f38a0" name="Changes" comment="avtosalon">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/avtosalon/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/avtosalon/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/avtosalon/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/avtosalon/urls.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -15,6 +19,81 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;MartinChitakov&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;git@github.com:MartinChitakov/avtosalon.git&quot;,
+    &quot;accountId&quot;: &quot;07ecacc5-0933-41e6-81d4-2078510da552&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.334481888696528" />
+      <entry key="MS500" value="1.8032939967570338" />
+      <entry key="S2" value="1.946713631236714" />
+      <entry key="S5" value="1.9783346878195123" />
+      <entry key="S10" value="1.9891081976831437" />
+      <entry key="S30" value="2.020043550016381" />
+      <entry key="S60" value="2.45892286363138" />
+      <entry key="M2" value="4.034310106856185" />
+      <entry key="M5" value="6.964771249851124" />
+      <entry key="M10" value="8.684439858764161" />
+      <entry key="M15" value="9.381127494746362" />
+      <entry key="M30" value="10.150454602440904" />
+      <entry key="H1" value="10.56469636055304" />
+      <entry key="H2" value="10.779649719373275" />
+      <entry key="H4" value="10.889141849170915" />
+      <entry key="D1" value="10.981428057883761" />
+      <entry key="W1" value="10.997344515127432" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.2845764857546609" />
+      <entry key="MS500" value="1.7886289791919545" />
+      <entry key="S2" value="1.9426883059524602" />
+      <entry key="S5" value="1.9766928594012612" />
+      <entry key="S10" value="1.9882818821978556" />
+      <entry key="S30" value="2.019760187408758" />
+      <entry key="S60" value="2.458719462148411" />
+      <entry key="M2" value="4.03409791725759" />
+      <entry key="M5" value="6.964604376808595" />
+      <entry key="M10" value="8.684332397386136" />
+      <entry key="M15" value="9.381049368462282" />
+      <entry key="M30" value="10.150411959507704" />
+      <entry key="H1" value="10.56467407552165" />
+      <entry key="H2" value="10.77963832688286" />
+      <entry key="H4" value="10.889136089263445" />
+      <entry key="D1" value="10.981427088956437" />
+      <entry key="W1" value="10.997344376488913" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7,
@@ -27,7 +106,10 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Django Server.avtosalon.executor": "Run",
+    "KEY_CHAT_IN_TOOLWINDOW": "false",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -42,7 +124,7 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "settings.editor.selected.configurable": "ml.llm.AcpAgentsConfigurable",
     "to.speed.mode.migration.done": "true"
   }
 }]]></component>
@@ -54,6 +136,7 @@
       <option name="PARENT_ENVS" value="true" />
       <envs>
         <env name="PYTHONUNBUFFERED" value="1" />
+        <env name="DJANGO_SETTINGS_MODULE" value="avtosalon.settings" />
       </envs>
       <option name="SDK_HOME" value="" />
       <option name="WORKING_DIRECTORY" value="" />
@@ -90,7 +173,8 @@
       <updated>1794471392119</updated>
       <workItem from="1794471393117" duration="788000" />
       <workItem from="1794475473747" duration="323000" />
-      <workItem from="1794475806243" duration="70000" />
+      <workItem from="1794475806243" duration="778000" />
+      <workItem from="1796976039346" duration="2414000" />
     </task>
     <task id="LOCAL-00001" summary="avtosalon">
       <option name="closed" value="true" />
