@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ brand }} | Автосалон{% endblock %}
+{% block heading %}{{ brand }}{% endblock %}
+{% block tagline %}<div class="page_tagline">Автомобили от избраната марка</div>{% endblock %}
+
+{% block content %}
+{% if cars %}
+    {% include 'cars/_car_cards.html' %}
+{% else %}
+    <p class="empty">Няма автомобили от тази марка.</p>
+{% endif %}
+<p class="back"><a href="{% url 'brand_list' %}">Към всички марки</a></p>
+{% endblock %}

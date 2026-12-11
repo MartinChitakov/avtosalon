@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block title %}Марки | Автосалон{% endblock %}
+{% block heading %}Марки{% endblock %}
+
+{% block content %}
+{% if brands %}
+<div class="car_grid classic">
+    {% for brand in brands %}
+    <a class="portfolio_type themeborder brand_card" href="{% url 'brand_detail' brand.id %}">
+        <strong>{{ brand }}</strong>
+        <span>{{ brand.car_count }} автомобил{{ brand.car_count|pluralize:"а" }}</span>
+    </a>
+    {% endfor %}
+</div>
+{% else %}
+<p class="empty">Все още няма добавени марки.</p>
+{% endif %}
+{% endblock %}

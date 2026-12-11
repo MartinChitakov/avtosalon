@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{{ car }} | Автосалон{% endblock %}
+{% block heading %}{{ car.brand }} {{ car.model_name }}{% endblock %}
+
+{% block content %}
+<div class="car_detail">
+    <img src="{% static 'cars/car.svg' %}" alt="{{ car }}" width="700" height="466">
+    <div class="detail_panel">
+        <div class="price"><span class="single_car_price">{{ car.price|floatformat:"-2" }} €</span></div>
+        <dl>
+            <div><dt><span class="ti-tag" aria-hidden="true"></span>Марка</dt><dd><a href="{% url 'brand_detail' car.brand.id %}">{{ car.brand }}</a></dd></div>
+            <div><dt><span class="ti-car" aria-hidden="true"></span>Модел</dt><dd>{{ car.model_name }}</dd></div>
+            <div><dt><span class="ti-calendar" aria-hidden="true"></span>Година</dt><dd>{{ car.year }}</dd></div>
+        </dl>
+        <div class="actions">
+            <a class="button" href="{% url 'car_edit' car.id %}">Редактирай</a>
+            <a class="button danger" href="{% url 'car_delete' car.id %}">Изтрий</a>
+        </div>
+    </div>
+</div>
+<p class="back"><a href="{% url 'car_list' %}">Към всички автомобили</a></p>
+{% endblock %}

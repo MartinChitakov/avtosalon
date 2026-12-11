@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block title %}Изтриване | Автосалон{% endblock %}
+{% block heading %}Изтриване на автомобил{% endblock %}
+
+{% block content %}
+<form class="form_panel" method="post">
+    {% csrf_token %}
+    <p>Сигурни ли сте, че искате да изтриете <strong>{{ car }}</strong>?</p>
+    <div class="actions">
+        <button class="button danger" type="submit">Да, изтрий</button>
+        <a href="{% url 'car_detail' car.id %}">Отказ</a>
+    </div>
+</form>
+{% endblock %}

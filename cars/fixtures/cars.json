@@ -1,0 +1,18 @@
+[
+  {"model": "cars.brand", "pk": 1, "fields": {"name": "Audi"}},
+  {"model": "cars.brand", "pk": 2, "fields": {"name": "BMW"}},
+  {"model": "cars.brand", "pk": 3, "fields": {"name": "Mercedes-Benz"}},
+  {"model": "cars.brand", "pk": 4, "fields": {"name": "Toyota"}},
+  {"model": "cars.brand", "pk": 5, "fields": {"name": "Volkswagen"}},
+  {"model": "cars.brand", "pk": 6, "fields": {"name": "Opel"}},
+  {"model": "cars.car", "pk": 1, "fields": {"model_name": "A4", "year": 2018, "price": "17900.00", "brand": 1}},
+  {"model": "cars.car", "pk": 2, "fields": {"model_name": "Q5", "year": 2020, "price": "32500.00", "brand": 1}},
+  {"model": "cars.car", "pk": 3, "fields": {"model_name": "320d", "year": 2019, "price": "23900.00", "brand": 2}},
+  {"model": "cars.car", "pk": 4, "fields": {"model_name": "X5", "year": 2021, "price": "54900.00", "brand": 2}},
+  {"model": "cars.car", "pk": 5, "fields": {"model_name": "C 220", "year": 2017, "price": "19800.00", "brand": 3}},
+  {"model": "cars.car", "pk": 6, "fields": {"model_name": "Corolla", "year": 2022, "price": "21500.00", "brand": 4}},
+  {"model": "cars.car", "pk": 7, "fields": {"model_name": "RAV4", "year": 2021, "price": "29900.00", "brand": 4}},
+  {"model": "cars.car", "pk": 8, "fields": {"model_name": "Golf", "year": 2016, "price": "11200.00", "brand": 5}},
+  {"model": "cars.car", "pk": 9, "fields": {"model_name": "Passat", "year": 2019, "price": "16700.00", "brand": 5}},
+  {"model": "cars.car", "pk": 10, "fields": {"model_name": "Astra", "year": 2015, "price": "6900.00", "brand": 6}}
+]

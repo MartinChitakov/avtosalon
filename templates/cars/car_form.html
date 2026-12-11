@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block title %}{% if car_id %}Редактиране{% else %}Добавяне{% endif %} | Автосалон{% endblock %}
+{% block heading %}{% if car_id %}Редактиране на автомобил{% else %}Добавяне на автомобил{% endif %}{% endblock %}
+
+{% block content %}
+<form class="form_panel" method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <div class="actions">
+        <button class="button" type="submit">Запази</button>
+        <a href="{% if car_id %}{% url 'car_detail' car_id %}{% else %}{% url 'car_list' %}{% endif %}">Отказ</a>
+    </div>
+</form>
+{% endblock %}

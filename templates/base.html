@@ -1,0 +1,63 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="bg" data-menu="leftalign">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Автосалон{% endblock %}</title>
+    <link rel="icon" href="{% static 'cars/car.svg' %}">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+    <!-- Тема Grand Car Rental -->
+    <link rel="stylesheet" href="{% static 'theme/css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'theme/css/menus/leftalignmenu.css' %}">
+    <link rel="stylesheet" href="{% static 'theme/css/themify-icons.css' %}">
+    <link rel="stylesheet" href="{% static 'theme/css/kirki.css' %}">
+    <link rel="stylesheet" href="{% static 'theme/css/grid.css' %}">
+    <!-- Нашият CSS е последен, за да има предимство пред темата -->
+    <link rel="stylesheet" href="{% static 'cars/style.css' %}">
+</head>
+<body>
+<div id="wrapper" class="hasbg transparent">
+    <header class="top_bar hasbg">
+        <div class="standard_wrapper">
+            <a class="site_logo" href="{% url 'car_list' %}"><span class="ti-car" aria-hidden="true"></span>Автосалон</a>
+            <nav id="menu_wrapper">
+                <div>
+                    {% with page=request.resolver_match.url_name %}
+                    <ul id="main_menu" class="nav">
+                        <li class="{% if page == 'car_list' %}current-menu-item{% endif %}"><a href="{% url 'car_list' %}">Автомобили</a></li>
+                        <li class="{% if page == 'brand_list' %}current-menu-item{% endif %}"><a href="{% url 'brand_list' %}">Марки</a></li>
+                        <li class="{% if page == 'car_add' %}current-menu-item{% endif %}"><a href="{% url 'car_add' %}">Добави</a></li>
+                    </ul>
+                    {% endwith %}
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div id="page_caption" class="hasbg {% block caption_class %}{% endblock %}">
+        <div class="page_title_wrapper">
+            <h1>{% block heading %}Автосалон{% endblock %}</h1>
+            {% block tagline %}{% endblock %}
+        </div>
+    </div>
+
+    <main id="page_content_wrapper">
+        <div class="standard_wrapper">
+            {% block content %}{% endblock %}
+        </div>
+    </main>
+
+    <footer class="footer_bar">
+        <div class="footer_bar_wrapper">
+            <div id="copyright">© Автосалон</div>
+            <ul id="footer_menu">
+                <li><a href="{% url 'car_list' %}">Автомобили</a></li>
+                <li><a href="{% url 'brand_list' %}">Марки</a></li>
+                <li><a href="{% url 'admin:index' %}">Администрация</a></li>
+            </ul>
+        </div>
+    </footer>
+</div>
+</body>
+</html>

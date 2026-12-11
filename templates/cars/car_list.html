@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block caption_class %}home{% endblock %}
+{% block heading %}Намери своя автомобил{% endblock %}
+{% block tagline %}<div class="page_tagline">Разгледай всички автомобили или потърси по модел</div>{% endblock %}
+
+{% block content %}
+<form class="search_panel" method="get" action="{% url 'car_list' %}">
+    <input type="search" name="q" value="{{ query }}" placeholder="Търсене по модел" aria-label="Търсене по модел">
+    <button class="button" type="submit">Търси</button>
+</form>
+
+{% if query %}
+<p class="result_info">Резултати за „{{ query }}“. <a href="{% url 'car_list' %}">Покажи всички</a></p>
+{% endif %}
+
+{% if cars %}
+    {% include 'cars/_car_cards.html' %}
+{% elif query %}
+    <p class="empty">Няма намерени автомобили за „{{ query }}“.</p>
+{% else %}
+    <p class="empty">Все още няма добавени автомобили.</p>
+{% endif %}
+{% endblock %}

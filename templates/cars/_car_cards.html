@@ -1,0 +1,15 @@
+{% load static %}
+<div class="car_grid classic">
+    {% for car in cars %}
+    <article class="portfolio_type themeborder">
+        <a href="{% url 'car_detail' car.id %}"><img src="{% static 'cars/car.svg' %}" alt="{{ car }}" width="700" height="466"></a>
+        <div class="car_card_body">
+            <div>
+                <h4><a href="{% url 'car_detail' car.id %}">{{ car.brand }} {{ car.model_name }}</a></h4>
+                <p><span class="ti-calendar" aria-hidden="true"></span>{{ car.year }} г. | <a href="{% url 'brand_detail' car.brand.id %}">{{ car.brand }}</a></p>
+            </div>
+            <div class="single_car_price">{{ car.price|floatformat:"-2" }} €</div>
+        </div>
+    </article>
+    {% endfor %}
+</div>
